@@ -159,25 +159,3 @@ The notebook writes yaml configs, label lists and runs under `ROOT`, which is `/
 
 Check each dataset's own licence before reusing anything beyond this project.
 
-======================================================================
-FILE: .gitignore
-======================================================================
-# datasets: only the yaml configs are tracked, the images and labels are not
-data/*
-!data/README.md
-!data/*.yaml
-
-# training output from the notebook
-runs/
-outputs/
-
-# python
-__pycache__/
-*.py[cod]
-.venv/
-venv/
-.ipynb_checkpoints/
-
-# os
-.DS_Store
-Thumbs.db
