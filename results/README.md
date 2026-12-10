@@ -1,6 +1,4 @@
-======================================================================
-FILE: results/README.md
-======================================================================
+
 # results
 
 One folder per run, holding the small text and image files that document it. The weights are in `models/`, the full run folders (dataloaders, batch images, checkpoints) stay on the training machine.
