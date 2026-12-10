@@ -1,0 +1,10 @@
+path: /kaggle/working/pcb_xfactory
+train: /kaggle/working/pcb_xfactory/lists/ds_train.txt
+val: /kaggle/working/pcb_xfactory/lists/ds_val.txt
+names:
+  0: short
+  1: open
+  2: mouse_bite
+  3: spurious_copper
+  4: scratch
+  5: spur
