@@ -159,3 +159,7 @@ The notebook writes yaml configs, label lists and runs under `ROOT`, which is `/
 
 Check each dataset's own licence before reusing anything beyond this project.
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://pcbxfactory-app.streamlit.app/)
+
+🚀 **Try the interactive application:** 
+[PCB XFactory – Live Demo](https://pcbxfactory-app.streamlit.app/)
